@@ -26,4 +26,7 @@ split_large_raster(
     preferred_tile_size=2048,
     min_tile_size=1024
 )
+```
+## Author
+**Nil Işıl**
 
