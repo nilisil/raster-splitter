@@ -14,3 +14,6 @@ A simple and efficient Python script to split large spatial raster files (`.tif`
 Install the required dependencies using:
 ```bash
 pip install -r requirements.txt
+
+## Author
+**Nil Işıl**
