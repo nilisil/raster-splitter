@@ -12,8 +12,18 @@ A simple and efficient Python script to split large spatial raster files (`.tif`
 - `rasterio`
 
 Install the required dependencies using:
-```bash
-pip install -r requirements.txt
+`pip install -r requirements.txt`
 
-## Author
-**Nil Işıl**
+## Usage
+You can run the script by importing the `split_large_raster` function into your own Python code:
+
+```python
+from raster_splitter import split_large_raster
+
+split_large_raster(
+    input_file="path/to/large_raster.tif",
+    output_folder="path/to/output_tiles",
+    preferred_tile_size=2048,
+    min_tile_size=1024
+)
+
